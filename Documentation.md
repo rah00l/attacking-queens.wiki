@@ -8,10 +8,10 @@
 | [#assign_pieces](#assign_pieces) | Assign pieces on board. |
 | [#pieces_to_assign](#pieces_to_assign) | Assigns n/2 pieces of board size. |
 | [#assign_unique_pieces](#assign_unique_pieces) | Assigns unique coordinate by calling recursive. |
-| [#attacking?](#attacking?) | Verifies attacking conditions. |
-| [#horizontally?](#horizontally?) | Verifies for horizontally attacking queens. |
-| [#vertically?](#vertically?) | Verifies for vertically attacking queens. |
-| [#diagonally?](#diagonally?) | Verifies for diagonally attacking queens. |
+| [#attacking?](#attacking) | Verifies attacking conditions. |
+| [#horizontally?](#horizontally) | Verifies for horizontally attacking queens. |
+| [#vertically?](#vertically) | Verifies for vertically attacking queens. |
+| [#diagonally?](#diagonally) | Verifies for diagonally attacking queens. |
 
 
 #### run
@@ -61,6 +61,7 @@ attacking_pairs.map do |pair|
   pair.map(&:coordinates)
 end
 ```
+
 #### assign_unique_pieces
 Assigns unique coordinate by calling recursive.
 ```ruby
