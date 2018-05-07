@@ -79,23 +79,23 @@ assign_unique_pieces
 #### attacking?
 Verifies attacking conditions.
 ```ruby
-  diagonally? || vertically? || horizontally?
+diagonally? || vertically? || horizontally?
 ```
 
 #### horizontally?
 Verifies for horizontally attacking queens.
 ```ruby
-  axis?(:y)
+axis?(:y)
 ```
 
 #### vertically?
 Verifies for vertically attacking queens.
 ```ruby
-  axis?(:x)
+axis?(:x)
 ```
 
 #### diagonally?
 Verifies for diagonally attacking queens.
 ```ruby
-  difference_on_axis(:x) == difference_on_axis(:y)
+difference_on_axis(:x) == difference_on_axis(:y)
 ```
